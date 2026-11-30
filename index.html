@@ -91,6 +91,30 @@ function t(key){return LANG[currentLang][key]||key}
 function switchLang(lang){currentLang=lang;document.getElementById('pageTitle').textContent=t('title');document.getElementById('cno').placeholder=t('placeholder');document.getElementById('btnQuery').textContent=t('query');document.getElementById('lblShipInfo').textContent=t('shipInfo');document.getElementById('lblTicket').textContent=t('ticket');document.getElementById('lblTicket2').textContent=t('ticket2');document.getElementById('lblPrompt').textContent=t('noData');var items=document.querySelectorAll('#langBar a');for(var i=0;i<items.length;i++)items[i].className='';var langMap={zh:0,es:1,pt:2};if(langMap[lang]!==undefined)items[langMap[lang]].className='active';if(document.getElementById('cno').value.trim())doQuery()}
 
 var orderData = {
+ "0082800082809774499764001": {
+  "refNo": "JHE0000207888CN",
+  "trackNo": "0082800082809774499764001",
+  "destination": "ES",
+  "localTime": "2026-12-01 05:22:58",
+  "status": "Mercancía recogida",
+  "receiver": "Roberto Pinillos Lopez de Munain",
+  "pieces": 1,
+  "receiverInfo": {
+   "nome": "Roberto Pinillos Lopez de Munain",
+   "pais": "Espana",
+   "cidade": "Logrono",
+   "rua": "Calle Pedregales n 20, 3 D",
+   "cep": "26006",
+   "telefone": "676644111"
+  },
+  "records": [
+   {
+    "time": "2026-12-01 05:22:58",
+    "location": "Guangzhou",
+    "desc": "Mercancía recogida"
+   }
+  ]
+ },
  "0082800082809774507625001": {
   "refNo": "JHE0000207620CN",
   "trackNo": "0082800082809774507625001",
