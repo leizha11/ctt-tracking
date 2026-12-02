@@ -91,6 +91,54 @@ function t(key){return LANG[currentLang][key]||key}
 function switchLang(lang){currentLang=lang;document.getElementById('pageTitle').textContent=t('title');document.getElementById('cno').placeholder=t('placeholder');document.getElementById('btnQuery').textContent=t('query');document.getElementById('lblShipInfo').textContent=t('shipInfo');document.getElementById('lblTicket').textContent=t('ticket');document.getElementById('lblTicket2').textContent=t('ticket2');document.getElementById('lblPrompt').textContent=t('noData');var items=document.querySelectorAll('#langBar a');for(var i=0;i<items.length;i++)items[i].className='';var langMap={zh:0,es:1,pt:2};if(langMap[lang]!==undefined)items[langMap[lang]].className='active';if(document.getElementById('cno').value.trim())doQuery()}
 
 var orderData = {
+ "0082800082809774571189001": {
+  "refNo": "JHE0000208428CN",
+  "trackNo": "0082800082809774571189001",
+  "destination": "ES",
+  "localTime": "2026-12-01 20:21:53",
+  "status": "Mercancía recogida",
+  "receiver": "Begona Fernandez Alvarez",
+  "pieces": 1,
+  "receiverInfo": {
+   "nome": "Begona Fernandez Alvarez",
+   "pais": "Espana",
+   "cidade": "Foz",
+   "rua": "Rua Marineiro Chila n 18, 4 A",
+   "cep": "27780",
+   "telefone": "692179490"
+  },
+  "records": [
+   {
+    "time": "2026-12-01 20:21:53",
+    "location": "Guangzhou",
+    "desc": "Mercancía recogida"
+   }
+  ]
+ },
+ "0082800082809774612407001": {
+  "refNo": "JHE0000209465CN",
+  "trackNo": "0082800082809774612407001",
+  "destination": "ES",
+  "localTime": "2026-12-02 23:22:16",
+  "status": "Mercancía recogida",
+  "receiver": "Jose Maria Martinez Rodrigo",
+  "pieces": 1,
+  "receiverInfo": {
+   "nome": "Jose Maria Martinez Rodrigo",
+   "pais": "Espana",
+   "cidade": "Palma del Rio",
+   "rua": "C/ Madre Carmen, 3, bajo B",
+   "cep": "14700",
+   "telefone": "628776210"
+  },
+  "records": [
+   {
+    "time": "2026-12-02 23:22:16",
+    "location": "Guangzhou",
+    "desc": "Mercancía recogida"
+   }
+  ]
+ },
  "0082800082809774499764001": {
   "refNo": "JHE0000207888CN",
   "trackNo": "0082800082809774499764001",
