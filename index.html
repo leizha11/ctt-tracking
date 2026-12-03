@@ -91,6 +91,30 @@ function t(key){return LANG[currentLang][key]||key}
 function switchLang(lang){currentLang=lang;document.getElementById('pageTitle').textContent=t('title');document.getElementById('cno').placeholder=t('placeholder');document.getElementById('btnQuery').textContent=t('query');document.getElementById('lblShipInfo').textContent=t('shipInfo');document.getElementById('lblTicket').textContent=t('ticket');document.getElementById('lblTicket2').textContent=t('ticket2');document.getElementById('lblPrompt').textContent=t('noData');var items=document.querySelectorAll('#langBar a');for(var i=0;i<items.length;i++)items[i].className='';var langMap={zh:0,es:1,pt:2};if(langMap[lang]!==undefined)items[langMap[lang]].className='active';if(document.getElementById('cno').value.trim())doQuery()}
 
 var orderData = {
+ "0082800082809774644728001": {
+  "refNo": "JHE0000211851CN",
+  "trackNo": "0082800082809774644728001",
+  "destination": "PT",
+  "localTime": "2026-12-03 23:55:36",
+  "status": "Mercancía recogida",
+  "receiver": "Monica Pacheco",
+  "pieces": 1,
+  "receiverInfo": {
+   "nome": "Monica Pacheco",
+   "pais": "Portugal",
+   "cidade": "Setubal",
+   "rua": "Rua Vale de Grou n 41",
+   "cep": "2910-128",
+   "telefone": "926302827"
+  },
+  "records": [
+   {
+    "time": "2026-12-03 23:55:36",
+    "location": "Guangzhou",
+    "desc": "Mercancía recogida"
+   }
+  ]
+ },
  "0082800082809774635037001": {
   "refNo": "JHE0000211079CN",
   "trackNo": "0082800082809774635037001",
