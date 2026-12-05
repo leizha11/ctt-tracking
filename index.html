@@ -91,6 +91,30 @@ function t(key){return LANG[currentLang][key]||key}
 function switchLang(lang){currentLang=lang;document.getElementById('pageTitle').textContent=t('title');document.getElementById('cno').placeholder=t('placeholder');document.getElementById('btnQuery').textContent=t('query');document.getElementById('lblShipInfo').textContent=t('shipInfo');document.getElementById('lblTicket').textContent=t('ticket');document.getElementById('lblTicket2').textContent=t('ticket2');document.getElementById('lblPrompt').textContent=t('noData');var items=document.querySelectorAll('#langBar a');for(var i=0;i<items.length;i++)items[i].className='';var langMap={zh:0,es:1,pt:2};if(langMap[lang]!==undefined)items[langMap[lang]].className='active';if(document.getElementById('cno').value.trim())doQuery()}
 
 var orderData = {
+ "0082800082809774699122001": {
+  "refNo": "JHE0000213947CN",
+  "trackNo": "0082800082809774699122001",
+  "destination": "ES",
+  "localTime": "2026-12-06 02:01:18",
+  "status": "Mercancía recogida",
+  "receiver": "Salvador Palma Palma",
+  "pieces": 1,
+  "receiverInfo": {
+   "nome": "Salvador Palma Palma",
+   "pais": "Espana",
+   "cidade": "Malaga",
+   "rua": "Calle Doctor Norman Bethune n 7, Escalera 9, 1 B",
+   "cep": "29010",
+   "telefone": "696484134"
+  },
+  "records": [
+   {
+    "time": "2026-12-06 02:01:18",
+    "location": "Guangzhou",
+    "desc": "Mercancía recogida"
+   }
+  ]
+ },
  "0082800082809774740794001": {
   "refNo": "JHE0000213141CN",
   "trackNo": "0082800082809774740794001",
